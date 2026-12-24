@@ -1,0 +1,14 @@
+{
+  "name": "obey-stop-learn",
+  "owner": {
+    "name": "Bévolo Iván"
+  },
+  "plugins": [
+    {
+      "name": "obey-stop-learn",
+      "source": "./",
+      "description": "Your AI fails, changes one word and hands you the same thing? Two failures and there is no third try until it does real research, at the depth you choose (levels 1-5)."
+    }
+  ],
+  "description": "OBEY: STOP and LEARN, a research brake for Claude Code."
+}

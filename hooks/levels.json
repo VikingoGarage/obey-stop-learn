@@ -1,0 +1,13 @@
+{
+  "levels": {
+    "1": {"name": "basic", "searches": 1, "sources": 1, "links": 0, "agents": 0},
+    "2": {"name": "medium", "searches": 3, "sources": 3, "links": 4, "agents": 0},
+    "3": {"name": "advanced", "searches": 6, "sources": 6, "links": 10, "agents": 0},
+    "4": {"name": "extreme", "searches": 6, "sources": 6, "links": 20, "agents": 3},
+    "5": {"name": "atomic", "searches": 6, "sources": 6, "links": 35, "agents": 6}
+  },
+  "peripheral": {"extra_searches": 3, "options": 3},
+  "failures_to_block": 2,
+  "edits_to_warn": 6,
+  "ask_level_for_scripts": "comfy|8188|blender|render|lora|train|generat|genera"
+}
